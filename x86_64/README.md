@@ -8,6 +8,7 @@
 - [archiso-99-1-any](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/archiso-99-1-any.pkg.tar.zst)
 - [arkdep-2025](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/arkdep-2025.03.22-1-any.pkg.tar.zst)
 - [bearings-bin-1-0-x86_64](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/bearings-bin-1-0-x86_64.pkg.tar.zst)
+- [bisotun-r1](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/bisotun-r1.1baea00-1-x86_64.pkg.tar.zst)
 - [blackarch-mirrors-1-0-any](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/blackarch-mirrors-1-0-any.pkg.tar.zst)
 - [blackarch-mirrors-1-5-any](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/blackarch-mirrors-1-5-any.pkg.tar.zst)
 - [calamares-3](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/calamares-3.4.3-11-x86_64.pkg.tar.zst)
