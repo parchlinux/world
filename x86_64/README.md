@@ -94,6 +94,7 @@
 - [parch-hyprland-meta-1](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/parch-hyprland-meta-1.0-3-any.pkg.tar.zst)
 - [parch-hyprland-overview-2](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/parch-hyprland-overview-2.0-1-any.pkg.tar.zst)
 - [parch-installer-0](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/parch-installer-0.1.0-13-x86_64.pkg.tar.zst)
+- [parch-installer-0](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/parch-installer-0.1.0-27-x86_64.pkg.tar.zst)
 - [parch-iran-backgrounds-1](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/parch-iran-backgrounds-1.0.5-1-any.pkg.tar.zst)
 - [parch-iran-backgrounds-kde-1](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/parch-iran-backgrounds-kde-1.0.5-1-any.pkg.tar.zst)
 - [parch-iso-writer-0](https://git.parchlinux.com/repo/ppr/-/raw/main/x86_64/parch-iso-writer-0.1.3-1-x86_64.pkg.tar.zst)
